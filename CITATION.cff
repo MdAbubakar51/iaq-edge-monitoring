@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+
+message: >-
+  If you use this software, please cite it using the metadata below.
+  For the associated dataset, please also cite the Mendeley Data record
+  (doi: 10.17632/b5jvs7kykn.2).
+
+title: >-
+  Edge-Intelligent Indoor Air Quality Monitoring:
+  Implementation Materials and Analysis Pipeline
+
+type: software
+
+authors:
+  - family-names: Siddique
+    given-names: Md Abubakar
+
+version: "1.0.0"
+
+license: MIT
+
+repository-code: "https://github.com/MdAbubakar51/iaq-edge-monitoring"
+
+abstract: >-
+  Supporting implementation materials and analysis code for an
+  edge-intelligent IIoT framework for continuous indoor air quality
+  monitoring and edge-based actuation using a Raspberry Pi 5 and five
+  heterogeneous low-cost sensors: BME688, PMSA003I, SGP30, SGP40,
+  and MQ-135. The repository includes sensor-acquisition software,
+  post-training real-time IAQ classification and GPIO/relay
+  actuation-interface code, and the machine-learning analysis pipeline
+  covering regression, classification, temporal cross-validation,
+  feature ablation, and sensitivity analyses. The associated
+  experimental dataset is available through Mendeley Data
+  (doi: 10.17632/b5jvs7kykn.2).
+
+keywords:
+  - indoor air quality
+  - Industrial Internet of Things
+  - edge computing
+  - machine learning
+  - Raspberry Pi
+  - heterogeneous sensor fusion
+  - TVOC
+  - PM2.5
+  - eCO2
+  - LightGBM
+  - XGBoost
+  - MLP
+  - SMOTE
+  - real-time monitoring
+  - edge-based actuation
+
+references:
+  - type: data
+    title: >-
+      Longitudinal Indoor Air Quality Dataset Collected Using a
+      Low-Cost Multi-Sensor IoT Monitoring Platform
+    authors:
+      - family-names: Siddique
+        given-names: Md Abubakar
+    doi: 10.17632/b5jvs7kykn.2
+    version: "2"
+    year: 2026
+    publisher:
+      name: Mendeley Data
+    url: "https://doi.org/10.17632/b5jvs7kykn.2"

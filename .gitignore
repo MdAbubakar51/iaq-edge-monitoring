@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+venv/
+.env
+
+# Data and models (not released pre-publication)
+data/*.csv
+data/*.xlsx
+*.pkl
+*.joblib
+
+# Logs
+*.log
+air_quality_log.csv
+sgp30_baseline.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

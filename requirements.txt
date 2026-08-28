@@ -1,0 +1,64 @@
+# ============================================================
+# Edge-Intelligent Indoor Air Quality Monitoring
+# Python dependencies for analysis and Raspberry Pi deployment
+#
+# Standard installation:
+#   pip install -r requirements.txt
+#
+# Raspberry Pi OS, if required:
+#   pip install -r requirements.txt --break-system-packages
+# ============================================================
+
+
+# ------------------------------------------------------------
+# Raspberry Pi / hardware interface
+# ------------------------------------------------------------
+
+# CircuitPython compatibility layer providing board and busio
+adafruit-blinka>=8.0.0
+
+# Environmental and gas sensors
+adafruit-circuitpython-bme680>=3.3.0
+adafruit-circuitpython-pm25>=2.0.0
+adafruit-circuitpython-sgp30>=2.0.0
+adafruit-circuitpython-sgp40>=0.9.0
+
+# MCP3008 SPI interface
+spidev>=3.6
+
+# GPIO relay control
+gpiozero>=2.0
+
+
+# ------------------------------------------------------------
+# Data processing and machine learning
+# ------------------------------------------------------------
+
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+scikit-learn>=1.3.0
+imbalanced-learn>=0.11.0
+
+xgboost>=2.0.0
+lightgbm>=4.0.0
+
+# Used by scikit-learn and by the PCA/KMeans compatibility block
+threadpoolctl>=3.1.0
+
+
+# ------------------------------------------------------------
+# Visualization
+# ------------------------------------------------------------
+
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+
+# ------------------------------------------------------------
+# Raspberry Pi monitoring dashboard
+# ------------------------------------------------------------
+
+dash>=2.14.0
+plotly>=5.17.0
