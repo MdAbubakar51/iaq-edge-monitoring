@@ -21,13 +21,16 @@ The prototype uses:
 ```text
 iaq-edge-monitoring/
 ├── src/
-│   ├── air_quality_datacollection.py   # Sensor acquisition, logging, and dashboard
-│   └── iaq_realtime.py                 # MLP inference, relay-interface logic, and dashboard
+│   ├── README.md
+│   ├── air_quality_datacollection.py
+│   └── iaq_realtime.py
 ├── analysis/
-│   └── IAQ_ML_Analysis.py              # Complete machine-learning analysis pipeline
+│   └── IAQ_ML_Analysis.py
 ├── data/
-│   └── README.md                       # Detailed dataset documentation and download 
+│   └── README.md
 ├── requirements.txt
+├── CITATION.cff
+├── .gitignore
 ├── LICENSE
 └── README.md
 ```
@@ -206,15 +209,16 @@ The post-training real-time implementation contains GPIO logic for controlling a
 The implemented workflow is:
 
 ```text
-Sensor acquisition
-        ↓
-Feature preprocessing
-        ↓
-ML-based IAQ classification
-        ↓
-Decision logic
-        ↓
-GPIO relay signaling
+Download dataset
+      ↓
+Run IAQ_ML_Analysis.py
+      ↓
+Generated automatically:
+mlp_classifier.pkl
+scaler.pkl
+label_encoder.pkl
+      ↓
+Run src/iaq_realtime.py
 ```
 
 During the reported 8-day experimental data-collection period, the relay was **not connected to operational HVAC or air-purification equipment**. The implementation therefore validates the sensing, edge-inference, and actuation-interface architecture rather than a complete building-scale closed-loop HVAC controller.
